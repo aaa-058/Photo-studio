@@ -1,0 +1,211 @@
+/* --- Existing Styles (Your Original Code) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #000;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ff9800;
+}
+
+.hero {
+    background: url('images/hero.jpg') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-attachment: fixed;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* About Us Section in Hero */
+.about-us {
+    position: relative;
+    background: url('images/about.webp') no-repeat center center/cover;
+    padding: 30px;
+    margin: 20px 0;
+    border-radius: 10px;
+    max-width: 700px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.about-us::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.about-us h2, 
+.about-us p {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+.about-us h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.about-us p {
+    font-size: 1.1em;
+}
+
+/* Book Button */
+.book-btn {
+    background: #000;
+    border: 2px solid #000;
+    padding: 12px 25px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.book-btn:active {
+    background: white;
+    color: black;
+}
+
+.services, .portfolio, .contact {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.services h2, .portfolio h2, .contact h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.service-box {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-box div {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.contact-info {
+    font-size: 1.2em;
+    line-height: 1.8;
+    max-width: 400px;
+    margin: auto;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+.contact-info a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-info a:hover {
+    color: #ff9800;
+}
+
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* --- New Styles for Gallery Page --- */
+.gallery-section {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    margin: 40px 0 20px;
+    font-size: 2em;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.gallery-section .gallery {
+    margin-bottom: 40px;
+}
